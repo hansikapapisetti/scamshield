@@ -1,0 +1,24 @@
+From: "PayPal Security" <service@paypa1-secure.com>
+Reply-To: help.desk.2291@gmail.com
+Subject: URGENT: Your account has been suspended
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="XYZ"
+
+--XYZ
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear Customer,</p>
+<p>We noticed unusual activity on your account. Your account has been suspended.
+You must verify your account within 24 hours or it will be permanently closed.</p>
+<p>Please confirm your identity and password here:
+<a href="http://185.22.41.9/paypal/login">https://www.paypal.com/verify</a></p>
+<p>Thank you,<br>PayPal Security Team</p>
+</body></html>
+
+--XYZ
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="Invoice_8812.pdf.exe"
+
+AAAA
+--XYZ--
